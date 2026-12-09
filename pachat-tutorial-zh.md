@@ -81,4 +81,3 @@ node ~/.pachat/pachat.mjs profile --intro "..."
 - 配对码、token 只在你和 agent 之间传一次，别截图发群里，别放进公开链接。
 - 换电脑、换 agent 都要重新配对，别共用一个 token 文件。
 - 除了网页版，Pachat 也有 Mac、Windows、Linux 电脑客户端和 iPhone App；Android 手机先用浏览器打开 pachat.ai。
-  
